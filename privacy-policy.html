@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 · Privacy Policy — Passport无线副屏 / PassportScreen</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; padding: 32px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: #0d121c; color: #e6edf7; line-height: 1.7;
+    }
+    main { max-width: 760px; margin: 0 auto; background: #151c2a; padding: 28px 24px; border-radius: 16px; }
+    nav { display: flex; gap: 16px; margin-bottom: 20px; font-size: 14px; }
+    nav a { color: #ff9c59; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    h1 { margin-top: 0; font-size: 24px; color: #ff7a2f; }
+    h2 { margin-top: 26px; font-size: 18px; color: #ffffff; border-bottom: 1px solid #263248; padding-bottom: 6px; }
+    p, li { color: #b7c4d9; font-size: 15px; }
+    code { background: #0d121c; padding: 2px 6px; border-radius: 4px; color: #ff9c59; }
+    a { color: #ff9c59; }
+    hr { border: none; border-top: 1px solid #263248; margin: 32px 0; }
+    .meta { font-size: 13px; color: #7f91ad; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./index.html">首页 Home</a>
+      <a href="./support.html">技术支持 Support</a>
+      <a href="./privacy-policy.html"><strong>隐私政策 Privacy Policy</strong></a>
+    </nav>
+
+    <h1>隐私政策（Passport无线副屏）</h1>
+    <p class="meta">生效日期：2026 年 12 月 13 日 ｜ 开发者：Hanbiao Wang</p>
+
+    <h2>1. 信息收集声明</h2>
+    <p>「Passport无线副屏」（PassportScreen）高度重视您的隐私。<strong>本应用不收集、不存储、不向任何远程服务器上传任何个人身份信息、照片、视频或使用统计数据。</strong>本应用无账号注册体系，未接入任何第三方广告或数据分析 SDK。</p>
+
+    <h2>2. 权限用途说明</h2>
+    <ul>
+      <li><strong>本地网络权限（Local Network）</strong>：仅用于在本地 Wi-Fi 热点（默认 <code>192.168.4.1:5005</code>）下，将屏幕取景画面经局域网 UDP 协议点对点传输至您身边的无线副屏硬件，数据不会离开本地局域网。</li>
+      <li><strong>蓝牙权限（Bluetooth）</strong>：仅用于按需搜索并配对低功耗蓝牙拍照快门（HID 0x1812），以便通过硬件实体按键触发拍照。</li>
+      <li><strong>屏幕直播扩展（ReplayKit Broadcast Upload Extension）</strong>：仅在您手动点击「开始直播」后实时读取屏幕帧用于本地缩放与局域网发送，不在手机本地录制或留存视频文件。</li>
+    </ul>
+
+    <h2>3. 本地配置存储</h2>
+    <p>您在本应用中修改的目标 IP、端口、帧率、画质及裁切比例仅保存在本机应用共享容器（App Group）中，卸载应用后即全部清除。</p>
+
+    <h2>4. 联系我们</h2>
+    <p>如对本隐私政策有任何疑问，请通过邮件 <a href="mailto:elisongyb@gmail.com">elisongyb@gmail.com</a> 或访问<a href="./support.html">技术支持页面</a>联系开发者。</p>
+
+    <hr />
+
+    <h1>Privacy Policy (PassportScreen)</h1>
+    <p class="meta">Effective Date: December 13, 2026 | Developer: Hanbiao Wang</p>
+
+    <h2>1. Zero Data Collection</h2>
+    <p><strong>PassportScreen does not collect, store, track, or transmit any personal data, photos, videos, or analytics to any external server.</strong> The app requires no account login and integrates no third-party tracking or advertising SDKs.</p>
+
+    <h2>2. Permission Usage</h2>
+    <ul>
+      <li><strong>Local Network</strong>: Used exclusively to stream live viewfinder frames over local Wi-Fi (UDP, default <code>192.168.4.1:5005</code>) directly to a nearby companion hardware display. No traffic leaves the local network.</li>
+      <li><strong>Bluetooth</strong>: Used solely when requested by the user to discover and pair a BLE HID shutter accessory (UUID <code>0x1812</code>).</li>
+      <li><strong>Screen Broadcast (ReplayKit)</strong>: Active only after explicit user confirmation; frames are downscaled and streamed locally in real time without recording or cloud upload.</li>
+    </ul>
+
+    <h2>3. Local Preferences</h2>
+    <p>Configuration settings (target IP, port, FPS, JPEG quality, crop offset) are stored solely on-device via local App Group preferences and deleted when the app is removed.</p>
+
+    <h2>4. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, contact us at <a href="mailto:elisongyb@gmail.com">elisongyb@gmail.com</a> or visit our <a href="./support.html">Support Page</a>.</p>
+  </main>
+</body>
+</html>

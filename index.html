@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passport无线副屏 · PassportScreen</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: #0d121c; color: #e6edf7; line-height: 1.7;
+    }
+    main { max-width: 720px; margin: 0 auto; background: #151c2a; padding: 32px 26px; border-radius: 18px; text-align: center; }
+    .icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+    h1 { margin: 16px 0 6px; font-size: 26px; color: #ffffff; }
+    .sub { color: #ff9c59; font-size: 15px; margin: 0 0 22px; }
+    .desc { color: #b7c4d9; font-size: 15px; text-align: left; max-width: 580px; margin: 0 auto 26px; }
+    .btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 24px; }
+    .btn {
+      display: inline-block; padding: 11px 22px; border-radius: 10px;
+      text-decoration: none; font-weight: 600; font-size: 15px;
+    }
+    .btn-primary { background: #ff7a2f; color: #0d121c; }
+    .btn-secondary { background: #222e44; color: #e6edf7; }
+    footer { font-size: 13px; color: #7f91ad; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="./icon.png" alt="PassportScreen App Icon" />
+    <h1>Passport无线副屏 · PassportScreen</h1>
+    <p class="sub">iPhone 后置原生相机无线取景监视器 / Wireless Rear-Camera Viewfinder Companion</p>
+    <p class="desc">
+      专为开源 ESP32-C3 便携副屏硬件（240×320）打造的 iOS 取景伴侣。通过局域网 Wi-Fi 与 ReplayKit 实时推流 iPhone 原生相机 3:4 取景区域，支持自定义帧率、画质、裁切偏移微调及低功耗蓝牙快门一键配对，全程本地直连、零数据上传。
+    </p>
+    <div class="btns">
+      <a class="btn btn-primary" href="./support.html">技术支持 / Support</a>
+      <a class="btn btn-secondary" href="./privacy-policy.html">隐私政策 / Privacy Policy</a>
+    </div>
+    <footer>© 2026 Hanbiao Wang · Contact: elisongyb@gmail.com</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技术支持 · Support — Passport无线副屏 / PassportScreen</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; padding: 32px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: #0d121c; color: #e6edf7; line-height: 1.7;
+    }
+    main { max-width: 760px; margin: 0 auto; background: #151c2a; padding: 28px 24px; border-radius: 16px; }
+    nav { display: flex; gap: 16px; margin-bottom: 20px; font-size: 14px; }
+    nav a { color: #ff9c59; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    h1 { margin-top: 0; font-size: 24px; color: #ff7a2f; }
+    h2 { margin-top: 24px; font-size: 18px; color: #ffffff; border-bottom: 1px solid #263248; padding-bottom: 6px; }
+    p, li { color: #b7c4d9; font-size: 15px; }
+    code { background: #0d121c; padding: 2px 6px; border-radius: 4px; color: #ff9c59; }
+    a { color: #ff9c59; }
+    hr { border: none; border-top: 1px solid #263248; margin: 32px 0; }
+    .notice { background: #1e283b; border-left: 3px solid #ff7a2f; padding: 12px 14px; border-radius: 6px; font-size: 14px; color: #dbe6f7; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./index.html">首页 Home</a>
+      <a href="./support.html"><strong>技术支持 Support</strong></a>
+      <a href="./privacy-policy.html">隐私政策 Privacy Policy</a>
+    </nav>
+
+    <h1>Passport无线副屏（PassportScreen）技术支持</h1>
+    <p class="notice"><strong>硬件说明：</strong>本应用为开源便携副屏硬件（ESP32-C3 / 240×320 彩屏，兼容 APM1 局域网 UDP 图传协议）的 iOS 后置相机无线取景伴侣。</p>
+
+    <h2>快速上手</h2>
+    <ol>
+      <li>打开便携副屏硬件电源，在 iPhone「设置 → 无线局域网」连接热点 <code>PassportCam</code>（默认密码 <code>12345678</code>，提示无互联网时保持连接）。</li>
+      <li>打开「Passport无线副屏」，允许「本地网络」权限，点击「检测连接」确认出现绿色延迟提示。</li>
+      <li>（可选）点击「扫描快门」配对低功耗蓝牙快门 <code>PassportShutter</code>（HID 0x1812），配对后按副屏确认键即可触发原生相机快门。</li>
+      <li>点击底部橙色圆钮 → 点「开始直播」，等待倒计时结束后切回 iPhone 原生相机，即可在副屏实时查看后置构图并拍照。</li>
+    </ol>
+
+    <h2>常见问题</h2>
+    <ul>
+      <li><strong>提示本地网络权限被拒或连接超时</strong>：请前往 iPhone「设置 → 隐私与安全性 → 本地网络」（或「设置 → Passport无线副屏」），确认「本地网络」开关已开启，并确认 Wi-Fi 已连接到 <code>PassportCam</code>。</li>
+      <li><strong>副屏画面上下略有黑边或偏移</strong>：在应用底部「画面设置」中拖动「顶部偏移微调」滑块并观察可视化示意图，调整后重新开始直播即可生效。</li>
+      <li><strong>原生相机点击录像时直播中断</strong>：属于 iOS 系统在相机录像时优先独占媒体编码与音频通道的机制限制；普通拍照、人像模式与实况照片均可稳定监看。</li>
+      <li><strong>系统蓝牙设置搜不到快门</strong>：推荐直接在应用「监看」页点击「扫描快门」直连 <code>0x1812</code> 服务，自动拉起系统配对弹窗。</li>
+    </ul>
+
+    <h2>联系方式</h2>
+    <ul>
+      <li>技术支持邮箱：<a href="mailto:elisongyb@gmail.com">elisongyb@gmail.com</a></li>
+      <li>在线反馈与问题追踪：<a href="https://github.com/mewmewwow/passport-screen-support/issues" target="_blank" rel="noopener">GitHub Issues</a></li>
+      <li>隐私政策：<a href="./privacy-policy.html">查看完整隐私政策</a></li>
+    </ul>
+
+    <hr />
+
+    <h1>PassportScreen Support</h1>
+    <p class="notice"><strong>Hardware Requirement:</strong> PassportScreen is a companion viewfinder app for open-source ESP32-C3 portable 240×320 display hardware running the APM1 local UDP streaming firmware.</p>
+
+    <h2>Quick Start</h2>
+    <ol>
+      <li>Power on your portable display and join its Wi-Fi hotspot <code>PassportCam</code> (default password <code>12345678</code>; keep the Wi-Fi connection even without internet access).</li>
+      <li>Open <strong>PassportScreen</strong>, grant Local Network access, and tap <strong>Test Connection</strong> to confirm UDP reachability (default <code>192.168.4.1:5005</code>).</li>
+      <li>(Optional) Tap <strong>Scan Shutter</strong> to pair the BLE HID shutter (<code>PassportShutter</code>, UUID <code>0x1812</code>).</li>
+      <li>Tap the orange broadcast button → <strong>Start Broadcast</strong>, then switch to the native iPhone Camera app to frame rear-camera photos on the external display.</li>
+    </ol>
+
+    <h2>Troubleshooting</h2>
+    <ul>
+      <li><strong>Local Network denied / timeout:</strong> Enable Local Network access in iPhone <em>Settings → Privacy &amp; Security → Local Network → PassportScreen</em> and verify you are connected to <code>PassportCam</code>.</li>
+      <li><strong>Framing offset on different iPhone models:</strong> Open the <em>Settings</em> tab and adjust the <em>Top Offset</em> slider using the live preview diagram, then restart the broadcast.</li>
+      <li><strong>Video recording pauses broadcast:</strong> iOS prioritizes camera hardware encoding during native video recording; photo, Portrait, and Live Photo modes work smoothly.</li>
+    </ul>
+
+    <h2>Contact Us</h2>
+    <ul>
+      <li>Email: <a href="mailto:elisongyb@gmail.com">elisongyb@gmail.com</a></li>
+      <li>Issue Tracker: <a href="https://github.com/mewmewwow/passport-screen-support/issues" target="_blank" rel="noopener">GitHub Issues</a></li>
+      <li>Privacy Policy: <a href="./privacy-policy.html">Read Privacy Policy</a></li>
+    </ul>
+  </main>
+</body>
+</html>
